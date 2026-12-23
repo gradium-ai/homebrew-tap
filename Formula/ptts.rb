@@ -1,29 +1,29 @@
 class Ptts < Formula
   desc "Generate speech locally with Phonon"
   homepage "https://github.com/gradium-ai/xn-ptts"
-  version "0.10.0"
+  version "0.10.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.0/ptts-0.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1148fc9e5d3f914b84d3e54fe4dc434c02a4810b1a165a4769d4e8a5fcb23e2c"
+      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.1/ptts-0.10.1-aarch64-apple-darwin.tar.gz"
+      sha256 "63961312023640d2c941a48352e0e8519f5899e35665c7fdc3cd440f0608a0a3"
     end
     on_intel do
-      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.0/ptts-0.10.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e21ff875b7590e017e1e26757c6d162884f065f17e025ce2874563190815340f"
+      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.1/ptts-0.10.1-x86_64-apple-darwin.tar.gz"
+      sha256 "ee56ecf3ac45e8df523cca190b300f7fd1998b11af9d46b7e33e5644057d6f87"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.0/ptts-0.10.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "77fc12f1fcd45afd4ebc73bc2b7e314d66b1df961bd09313c24681bfd9861081"
+      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.1/ptts-0.10.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8071e0960c860428de1f8ac54e7d7e1d49c3298c490b8df61b992cf3a1b89f24"
     end
     on_intel do
-      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.0/ptts-0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "71bde07804987b3a2fb55eac0228c5c16658e275e43b8d7d258a139d8c8078b1"
+      url "https://github.com/gradium-ai/xn-ptts/releases/download/v0.10.1/ptts-0.10.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e0a03ede9b6e9759339fab4427e0f63b5d4b5a310a4d587491166583ef02df35"
     end
   end
 
@@ -40,6 +40,6 @@ class Ptts < Formula
   end
 
   test do
-    assert_equal "ptts 0.10.0\n", shell_output("#{bin}/ptts --version")
+    assert_equal "ptts 0.10.1\n", shell_output("#{bin}/ptts --version")
   end
 end
